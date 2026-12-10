@@ -2,7 +2,7 @@
 using FileDbKit;
 using Mini_Library.Domain.Entities;
 
-namespace Mini_Library.Infrustructure.Persintent;
+namespace Mini_Library.Infrastructure.Persintent;
 
 public class LibraryContext : FileDbContext
 {

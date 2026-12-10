@@ -2,8 +2,8 @@
 using Mini_Library.CustomeExceptions;
 using Mini_Library.Domain.Entities;
 using Mini_Library.Domain.Enums;
-using Mini_Library.Infrustructure.Persintent;
-using Mini_Library.Infrustructure.Repositories;
+using Mini_Library.Infrastructure.Persintent;
+using Mini_Library.Infrastructure.Repositories;
 using Mini_Library.Services;
 
 try

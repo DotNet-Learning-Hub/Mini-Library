@@ -3,7 +3,7 @@ using Mini_Library.Domain.Entities;
 using Mini_Library.Domain.Enums;
 using Mini_Library.Domain.Interfaces.Repostitory_contracts;
 
-namespace Mini_Library.Infrustructure.Repositories;
+namespace Mini_Library.Infrastructure.Repositories;
 
 public class LoanRepository(FileDbContext context, FileDbSet<Loan> set) : Repository<Loan>(context, set), ILoanRepository
 {

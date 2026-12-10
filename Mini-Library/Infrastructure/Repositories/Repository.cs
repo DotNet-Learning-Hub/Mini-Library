@@ -3,7 +3,7 @@ using Mini_Library.CustomeExceptions;
 using Mini_Library.Domain.Interfaces;
 using Mini_Library.Domain.Interfaces.Repostitory_contracts;
 
-namespace Mini_Library.Infrustructure.Repositories;
+namespace Mini_Library.Infrastructure.Repositories;
 
 public class Repository<T>(FileDbContext context, FileDbSet<T> set) : IRepository<T> where T : class, IEntity
 {

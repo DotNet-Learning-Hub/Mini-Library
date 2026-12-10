@@ -1,7 +1,7 @@
 using Mini_Library.Domain.Entities;
 using Mini_Library.Domain.Enums;
 
-namespace Mini_Library.Infrustructure.Persintent;
+namespace Mini_Library.Infrastructure.Persintent;
 public static class SeedData
 {
     // Fixed IDs make this idempotent even if the first startup is interrupted.

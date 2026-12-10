@@ -11,7 +11,7 @@
   <ItemGroup>
     <Folder Include="Domain\Interfaces\Service contracts\" />
     <Folder Include="DTOs\" />
-    <Folder Include="Infrustructure\Reporting\" />
+    <Folder Include="Infrastructure\Reporting\" />
     <Folder Include="Service\" />
   </ItemGroup>
 
